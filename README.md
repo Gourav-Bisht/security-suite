@@ -4,6 +4,12 @@ An automated black-box and functional security testing framework for locally hos
 
 ---
 
+## Project Roadmap
+
+![Security Assessment Suite Roadmap](docs/roadmap.svg)
+
+---
+
 ## Purpose
 
 Manual security reviews are slow and inconsistent. This suite automates the most common OWASP Top 10 checks so a developer or security engineer can point it at any web application and get a structured, evidence-backed report in minutes.
